@@ -1,4 +1,4 @@
-# AutoVerse - Smart Workshop Management & Diagnostic System
+ # AutoVerse - Smart Workshop Management & Diagnostic System
 
 ## 🚗 Project Overview
 AutoVerse is a web-based platform designed to digitize auto-electrical workshop operations, including appointment scheduling and fault diagnostics.
@@ -7,6 +7,10 @@ AutoVerse is a web-based platform designed to digitize auto-electrical workshop 
 - **Backend:** PHP
 - **Database:** MySQL
 - **Frontend:** HTML, CSS, JavaScript
+
+## 📁 Project Documentation
+- [📄 Click here to view Project Proposal](./Proposal.pdf)
+ 
 
 ## 📅 Current Status
 - [x] Project Proposal Submitted
